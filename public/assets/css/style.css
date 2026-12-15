@@ -1,0 +1,4 @@
+.card { border-radius: .75rem; }
+.btn-like { min-width: 4.5rem; }
+.card-title a { color: inherit; }
+.card-title a:hover { color: var(--bs-primary); }
